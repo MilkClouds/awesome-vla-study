@@ -186,6 +186,7 @@ Suggestions for papers, resources, or structural improvements are welcome — pl
 - [Awesome-RL-VLA](https://github.com/Denghaoyuan123/Awesome-RL-VLA) — RL for VLA models
 - [Awesome-VLA-Robotics](https://github.com/Jiaaqiliu/Awesome-VLA-Robotics) — Large-scale VLA paper collection
 - [awesome-physical-ai](https://github.com/keon/awesome-physical-ai) — A curated list of academic papers and resources on Physical AI
+- [LeRobot recording-check exercise](https://huggingface.co/datasets/kalanosai/synthetic-frozen-frames) — A four-episode synthetic exercise for practicing what to replay before VLA fine-tuning.
 
 ---
 
